@@ -18,7 +18,7 @@ import urllib.request
 from dataclasses import dataclass
 
 GEOCODER_URL = os.environ.get("SEPTA_GEOCODER_URL", "https://nominatim.openstreetmap.org/search")
-USER_AGENT = "septa-mcp/0.1 (+https://github.com/ellbur/septa-claude-connector)"
+USER_AGENT = "septa-mcp/0.1 (+https://github.com/ellbur/unofficial-septa-mcp)"
 TIMEOUT = float(os.environ.get("SEPTA_GEOCODER_TIMEOUT", "10"))
 CACHE_SECONDS = 24 * 3600
 MIN_INTERVAL = 1.0  # seconds between requests, per Nominatim's usage policy

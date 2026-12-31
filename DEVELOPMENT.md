@@ -181,7 +181,7 @@ your working copy. It needs [uv](https://docs.astral.sh/uv/), which builds a `.v
 `uv.lock` on first start and installs the package in editable mode:
 
 ```bash
-git clone https://github.com/ellbur/septa-mcp && cd septa-mcp
+git clone https://github.com/ellbur/unofficial-septa-mcp && cd unofficial-septa-mcp
 claude          # approve the "septa" server when prompted, then check with /mcp
 ```
 
