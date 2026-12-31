@@ -235,6 +235,9 @@ Triggers > Create trigger:
 `cloudbuild.yaml` builds the image and points both the service and the refresh job at it.
 Then deploy with `git push origin HEAD:deploy`.
 
+The connection keeps the repository's name as it was. After renaming the repository, connect it
+again and make a new trigger, as pushes stop starting builds and a trigger can't be moved.
+
 The service gets 1 GiB of memory: with every feed loaded, and the next schedule too in the
 days before it starts, the server uses up to ~350 MB, and processing a download briefly
 adds ~170 MB more. It mounts a Cloud Storage bucket at `/data` so the schedule survives cold
