@@ -32,7 +32,7 @@ from .gtfs import (
 log = logging.getLogger("septa_mcp")
 
 INSTRUCTIONS = """\
-SEPTA (Philadelphia) schedules and live status for Regional Rail (commuter trains), the
+An unofficial server, not run or endorsed by SEPTA. SEPTA (Philadelphia) schedules and live status for Regional Rail (commuter trains), the
 Metro (the subway: L1 Market-Frankford Line, B1/B2 Broad Street Line, B3 Broad-Ridge Spur;
 the trolleys T1-T5, G1, D1, D2; and the M1 Norristown High Speed Line) and buses.
 
@@ -93,9 +93,9 @@ All times are America/New_York local time. Not covered: NJ Transit, PATCO and Am
 """
 
 mcp = MCPServer(
-    name="septa",
-    title="SEPTA Regional Rail, Metro and bus",
-    description="SEPTA Regional Rail, Metro (subway, trolley) and bus schedules (GTFS) and real-time status.",
+    name="unofficial-septa",
+    title="Unofficial SEPTA: Regional Rail, Metro and bus",
+    description="Unofficial. SEPTA Regional Rail, Metro (subway, trolley) and bus schedules (GTFS) and real-time status.",
     instructions=INSTRUCTIONS,
     version="0.1.0",
 )

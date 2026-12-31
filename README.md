@@ -1,6 +1,6 @@
-# SEPTA MCP
+# Unofficial SEPTA MCP
 
-This is an MCP server for SEPTA (Southeastern Pennsylvania Transportation Authority) schedules and upcoming departures.
+This is an unofficial MCP server for SEPTA (Southeastern Pennsylvania Transportation Authority) schedules and upcoming departures.
 
 It lets a connected AI agent answer questions like:
 
@@ -14,11 +14,13 @@ It lets a connected AI agent answer questions like:
 
 To use it, add the MCP URL to your setup:
 
-- MCP URL: https://owenhealy.com/mcp/septa
+- MCP URL: https://owenhealy.com/mcp/unofficial-septa
+
+It's an independent project: SEPTA doesn't run, license or endorse it.
 
 No login or API key is required. All tools are read-only and use SEPTA's public data.
 
-To see the MCP requests and their responses, see https://owenhealy.com/mcp/septa/test
+To see the MCP requests and their responses, see https://owenhealy.com/mcp/unofficial-septa/test
 
 ## What it covers
 
